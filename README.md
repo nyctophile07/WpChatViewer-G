@@ -1,73 +1,178 @@
-# React + TypeScript + Vite
+# 💬 WA Archive Chat Viewer & Analytics
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A sleek, premium, and **100% client-side** WhatsApp chat backup explorer. This tool parses your exported `.zip` archives or raw `.txt` logs directly inside your browser memory — meaning your private messages, photos, and voice notes never touch an external server.
 
-Currently, two official plugins are available:
+## 🌐 Live Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+👉 [Open the Viewer](https://nyctophile07.github.io/WpChatViewer-G/)
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+# ✨ Features
 
-## Expanding the ESLint configuration
+### 📱 WhatsApp UI Mirror
+High-fidelity replication of the WhatsApp interface, complete with:
+- Light/Dark mode
+- Custom wallpaper backdrop
+- Native chat bubble styling
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+### 👤 Identify "Me"
+Instantly align any selected participant's messages to the right side (like your own outgoing messages) while everyone else remains on the left.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### 📊 Deep Analytics Dashboard
+Real-time insights including:
+- Message distribution stats
+- Active hour heatmaps
+- Most used emojis
+- Word frequency analysis
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### 🖼️ Local Media Gallery
+Browse all extracted media attachments including:
+- Images
+- Videos
+- Documents
+- Audio files
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+All rendered in a native-style lightbox gallery.
+
+### 🎙️ Vocal Speech Synthesizer
+Integrated Web Audio API support for:
+- Voice note playback
+- Audio tracking
+- In-browser speech demos
+
+### 📱 Responsive Layout
+Optimized for:
+- Mobile devices
+- Tablets
+- Desktop browsers
+
+---
+
+# 🚀 How to Use
+
+## Step 1 — Export Your WhatsApp Chat
+
+You can export any individual or group chat directly from the official WhatsApp app.
+
+---
+
+## 📱 On iPhone (iOS)
+
+1. Open the target WhatsApp chat
+2. Tap the contact/group name at the top
+3. Scroll down and tap **Export Chat**
+4. Choose:
+   - **Attach Media** *(recommended)*
+   - **Without Media**
+5. Save the generated `.zip` file
+
+---
+
+## 🤖 On Android
+
+1. Open the target WhatsApp chat
+2. Tap the **Three Dots (⋮)** menu
+3. Select:
+
+```text
+More → Export Chat
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+4. Choose:
+   - **Include Media**
+   - **Without Media**
+5. Save the generated `.zip` file
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+---
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Step 2 — Upload & Explore
+
+1. Visit the hosted website:
+
+👉 https://nyctophile07.github.io/WpChatViewer-G/
+
+2. Drag & drop your exported:
+   - `.zip` archive
+   - or `.txt` chat log
+
+3. Select yourself using the **Identify "Me"** dropdown
+
+4. Explore:
+   - 💬 Chat Viewer
+   - 📊 Analytics Dashboard
+   - 🖼️ Media Gallery
+
+---
+
+# 🔒 Privacy & Security
+
+Your data never leaves your device.
+
+## ✅ Zero Server Uploads
+All processing happens locally inside your browser memory.
+
+## ✅ No Tracking
+No:
+- analytics scripts
+- telemetry
+- cloud uploads
+- remote APIs
+
+## ✅ Ephemeral Memory
+Refreshing or closing the tab permanently deletes all loaded data instantly.
+
+---
+
+# 🛠️ Local Development
+
+## Clone the Repository
+
+```bash
+git clone https://github.com/YOUR_USERNAME/YOUR_REPOSITORY.git
+cd YOUR_REPOSITORY
 ```
+
+## Install Dependencies
+
+```bash
+npm install
+```
+
+## Start Development Server
+
+```bash
+npm run dev
+```
+
+## Build for Production
+
+```bash
+npm run build
+```
+
+---
+
+# 🧰 Tech Stack
+
+- React
+- Vite
+- Web Audio API
+- JSZip
+- Local Browser Storage APIs
+
+---
+
+# ❤️ Built For Privacy
+
+Designed with a strong focus on:
+- Privacy
+- Transparency
+- Local-first processing
+- Zero cloud dependency
+
+---
+
+# 📄 License
+
+This project is open-source and available under the MIT License.
